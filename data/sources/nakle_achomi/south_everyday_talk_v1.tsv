@@ -1,0 +1,301 @@
+external_id	category	persian_text	english_text
+talk-0001	greetings	سلام، روزت به خیر، کجا می‌روی؟	Hello, good day, where are you going?
+talk-0002	greetings	خدا را شکر، خوبم.	Thank God, I am fine.
+talk-0003	greetings	خیلی وقت است تو را ندیده‌ام.	I haven't seen you for a long time.
+talk-0004	greetings	پدر و مادرت چطورند؟	How are your father and mother?
+talk-0005	greetings	سلام مرا به خانواده‌ات برسان.	Give my regards to your family.
+talk-0006	greetings	صبح بخیر، دیشب خوب خوابیدی؟	Good morning, did you sleep well last night?
+talk-0007	greetings	خوش آمدی، بفرما داخل.	Welcome, please come in.
+talk-0008	greetings	دستت درد نکند، خیلی زحمت کشیدی.	Thank you, you went to a lot of trouble.
+talk-0009	greetings	قدمت روی چشم.	You are most welcome here.
+talk-0010	greetings	ببخشید که دیر آمدم.	Sorry that I came late.
+talk-0011	greetings	خداحافظ، مواظب خودت باش.	Goodbye, take care of yourself.
+talk-0012	greetings	به امید دیدار، فردا می‌بینمت.	See you, I will see you tomorrow.
+talk-0013	greetings	شب بخیر، خواب خوش ببینی.	Good night, sweet dreams.
+talk-0014	greetings	عیدت مبارک، سال خوبی داشته باشی.	Happy Eid, have a good year.
+talk-0015	greetings	تولدت مبارک، صد سال زنده باشی.	Happy birthday, may you live a hundred years.
+talk-0016	greetings	تبریک می‌گویم، خدا حفظش کند.	Congratulations, may God protect him.
+talk-0017	greetings	خدا رحمتش کند، آدم خوبی بود.	May God rest his soul, he was a good man.
+talk-0018	greetings	غم آخرت باشد.	May this be your last sorrow.
+talk-0019	greetings	سفر به خیر، زود برگرد.	Have a good trip, come back soon.
+talk-0020	greetings	چه خبر؟ همه چیز روبراه است؟	What's new? Is everything all right?
+talk-0021	greetings	خبری نیست، همه سلامت هستند.	Nothing new, everyone is well.
+talk-0022	greetings	از دیدنت خیلی خوشحال شدم.	I was very happy to see you.
+talk-0023	greetings	زحمت نکش، چیزی لازم نداریم.	Don't trouble yourself, we don't need anything.
+talk-0024	greetings	ممنون، خیلی لطف کردی.	Thanks, that was very kind of you.
+talk-0025	greetings	خواهش می‌کنم، کاری نکردم.	You're welcome, it was nothing.
+talk-0026	questions	اسم پدربزرگت چه بود؟	What was your grandfather's name?
+talk-0027	questions	اهل کدام روستا هستی؟	Which village are you from?
+talk-0028	questions	برادر بزرگت چند سال از تو بزرگ‌تر است؟	How many years older than you is your big brother?
+talk-0029	questions	خانه‌تان کجاست؟	Where is your house?
+talk-0030	questions	کی به اینجا رسیدی؟	When did you arrive here?
+talk-0031	questions	چرا دیروز نیامدی؟	Why didn't you come yesterday?
+talk-0032	questions	با چه کسی آمده‌ای؟	Who did you come with?
+talk-0033	questions	این مال کیست؟	Whose is this?
+talk-0034	questions	ناهار چه داریم؟	What do we have for lunch?
+talk-0035	questions	کلید خانه را کجا گذاشتی؟	Where did you put the house key?
+talk-0036	questions	چند تا بچه دارید؟	How many children do you have?
+talk-0037	questions	پسرت حالا چه کار می‌کند؟	What does your son do now?
+talk-0038	questions	دخترت عروسی کرده است؟	Has your daughter got married?
+talk-0039	questions	این حرف را از کجا شنیدی؟	Where did you hear this?
+talk-0040	questions	می‌دانی امروز چه روزی است؟	Do you know what day it is today?
+talk-0041	questions	چرا این‌قدر ناراحتی؟	Why are you so upset?
+talk-0042	questions	چیزی گم کرده‌ای؟	Have you lost something?
+talk-0043	questions	می‌توانی کمکم کنی؟	Can you help me?
+talk-0044	questions	این را چطور درست کردی؟	How did you make this?
+talk-0045	questions	تا کی اینجا می‌مانی؟	Until when are you staying here?
+talk-0046	questions	از شهر چه خبر داری؟	What news do you have from the city?
+talk-0047	questions	چه کسی در را باز کرد؟	Who opened the door?
+talk-0048	questions	کدام یکی را بیشتر دوست داری؟	Which one do you like more?
+talk-0049	questions	برای شام مهمان داریم؟	Do we have guests for dinner?
+talk-0050	questions	چای می‌خوری یا قهوه؟	Will you have tea or coffee?
+talk-0051	questions	آب سرد داری؟	Do you have cold water?
+talk-0052	questions	بچه‌ها کجا رفته‌اند؟	Where have the children gone?
+talk-0053	questions	این همه وقت کجا بودی؟	Where have you been all this time?
+talk-0054	questions	چرا جواب تلفن را ندادی؟	Why didn't you answer the phone?
+talk-0055	questions	فردا با ما می‌آیی؟	Will you come with us tomorrow?
+talk-0056	requests	لطفاً در را ببند.	Please close the door.
+talk-0057	requests	یک لیوان آب به من بده.	Give me a glass of water.
+talk-0058	requests	آهسته‌تر حرف بزن، بچه خواب است.	Speak more quietly, the baby is asleep.
+talk-0059	requests	کولر را روشن کن، خیلی گرم است.	Turn on the cooler, it is very hot.
+talk-0060	requests	بیا اینجا بنشین.	Come and sit here.
+talk-0061	requests	صبر کن، من هم می‌آیم.	Wait, I'm coming too.
+talk-0062	requests	عجله کن، دیر شد.	Hurry up, it's late.
+talk-0063	requests	این کیسه را برایم بیاور.	Bring this bag for me.
+talk-0064	requests	دستت را بشور، بعد غذا بخور.	Wash your hands, then eat.
+talk-0065	requests	کفشت را بیرون در بگذار.	Leave your shoes outside the door.
+talk-0066	requests	به مادرت بگو زود بیاید.	Tell your mother to come soon.
+talk-0067	requests	یک بار دیگر بگو، نشنیدم.	Say it once more, I didn't hear.
+talk-0068	requests	این را به کسی نگو.	Don't tell anyone about this.
+talk-0069	requests	مواظب باش، زمین خیس است.	Be careful, the floor is wet.
+talk-0070	requests	پنجره را باز کن، هوا گرم است.	Open the window, it is hot.
+talk-0071	requests	برو نان بخر و زود برگرد.	Go buy bread and come back soon.
+talk-0072	requests	به گوسفندها آب بده.	Give the sheep water.
+talk-0073	requests	ظرف‌ها را بشور و خشک کن.	Wash and dry the dishes.
+talk-0074	requests	سر و صدا نکنید، پدربزرگ خواب است.	Don't make noise, grandfather is sleeping.
+talk-0075	requests	یک کم جا باز کن، من هم بنشینم.	Make a little room so I can sit too.
+talk-0076	requests	بلند شو، صبح شده است.	Get up, it is morning.
+talk-0077	requests	تلفنت را به من بده.	Give me your phone.
+talk-0078	requests	با من بیا تا بازار.	Come with me to the market.
+talk-0079	requests	این نامه را برایم بخوان.	Read this letter for me.
+talk-0080	requests	دیگر گریه نکن، درست می‌شود.	Don't cry anymore, it will be fine.
+talk-0081	feelings	امروز خیلی خسته‌ام.	I am very tired today.
+talk-0082	feelings	دلم برای روزهای بچگی تنگ شده است.	I miss the days of my childhood.
+talk-0083	feelings	از این خبر خیلی خوشحال شدم.	I was very happy about this news.
+talk-0084	feelings	از تاریکی می‌ترسم.	I am afraid of the dark.
+talk-0085	feelings	حوصله‌ام سر رفته است.	I am bored.
+talk-0086	feelings	از دستش خیلی عصبانی هستم.	I am very angry with him.
+talk-0087	feelings	دلم گرفته، می‌خواهم تنها باشم.	I feel down, I want to be alone.
+talk-0088	feelings	خیلی گرسنه‌ام، چیزی برای خوردن هست؟	I'm very hungry, is there anything to eat?
+talk-0089	feelings	تشنه‌ام، آب خنک می‌خواهم.	I'm thirsty, I want cool water.
+talk-0090	feelings	از کارم راضی هستم.	I am satisfied with my work.
+talk-0091	feelings	نگران پسرم هستم، هنوز نیامده.	I'm worried about my son, he hasn't come yet.
+talk-0092	feelings	خجالت کشیدم و چیزی نگفتم.	I was embarrassed and said nothing.
+talk-0093	feelings	باورم نمی‌شود، راست می‌گویی؟	I can't believe it, are you serious?
+talk-0094	feelings	چه خوب شد که آمدی!	How good that you came!
+talk-0095	feelings	ای وای، دیر کردم!	Oh no, I'm late!
+talk-0096	feelings	دلم می‌خواهد به دریا بروم.	I feel like going to the sea.
+talk-0097	feelings	این آهنگ مرا یاد بچگی‌ام می‌اندازد.	This song reminds me of my childhood.
+talk-0098	feelings	از تنهایی خسته شده‌ام.	I am tired of being alone.
+talk-0099	feelings	خیالت راحت باشد، من هستم.	Don't worry, I'm here.
+talk-0100	feelings	به تو افتخار می‌کنم.	I am proud of you.
+talk-0101	feelings	دلم برایش سوخت.	I felt sorry for him.
+talk-0102	feelings	حالم خوب نیست، سرم درد می‌کند.	I don't feel well, I have a headache.
+talk-0103	feelings	چقدر خندیدیم، خیلی خوش گذشت.	How much we laughed, we had a great time.
+talk-0104	feelings	از حرفش دلخور شدم.	I was hurt by what he said.
+talk-0105	feelings	امیدوارم امسال باران بیاید.	I hope it rains this year.
+talk-0106	time_numbers	ساعت چند است؟	What time is it?
+talk-0107	time_numbers	ساعت هفت صبح بیدار شدم.	I woke up at seven in the morning.
+talk-0108	time_numbers	نیم ساعت دیگر برمی‌گردم.	I'll be back in half an hour.
+talk-0109	time_numbers	دو روز است که باران می‌بارد.	It has been raining for two days.
+talk-0110	time_numbers	هفتهٔ پیش به شهر رفتیم.	We went to the city last week.
+talk-0111	time_numbers	ماه دیگر عروسی برادرم است.	My brother's wedding is next month.
+talk-0112	time_numbers	پس‌فردا جمعه است.	The day after tomorrow is Friday.
+talk-0113	time_numbers	سه سال است که اینجا زندگی می‌کنیم.	We have been living here for three years.
+talk-0114	time_numbers	پنج تا تخم‌مرغ از مرغدانی آوردم.	I brought five eggs from the henhouse.
+talk-0115	time_numbers	ده تا نان بگیر.	Get ten loaves of bread.
+talk-0116	time_numbers	پدربزرگم هشتاد سال دارد.	My grandfather is eighty years old.
+talk-0117	time_numbers	از اینجا تا شهر یک ساعت راه است.	It is an hour's drive from here to the city.
+talk-0118	time_numbers	هر روز دو بار به گاوها آب می‌دهیم.	We water the cows twice a day.
+talk-0119	time_numbers	دیشب تا نصف شب بیدار بودم.	Last night I was awake until midnight.
+talk-0120	time_numbers	ظهر که شد، ناهار می‌خوریم.	When it's noon, we will eat lunch.
+talk-0121	time_numbers	غروب آفتاب به خانه برگشتیم.	We returned home at sunset.
+talk-0122	time_numbers	اول صبح نان می‌پزیم.	We bake bread first thing in the morning.
+talk-0123	time_numbers	ده دقیقه صبر کن.	Wait ten minutes.
+talk-0124	time_numbers	این خانه را بیست سال پیش ساختیم.	We built this house twenty years ago.
+talk-0125	time_numbers	هر کیلو خرما چند است؟	How much is a kilo of dates?
+talk-0126	time_numbers	چهار نفر هستیم، جا داری؟	There are four of us, do you have room?
+talk-0127	time_numbers	از صبح تا حالا چیزی نخورده‌ام.	I haven't eaten anything since morning.
+talk-0128	time_numbers	زمستان پارسال خیلی سرد بود.	Last winter was very cold.
+talk-0129	time_numbers	تا آخر هفته کار را تمام می‌کنم.	I'll finish the work by the end of the week.
+talk-0130	time_numbers	یک ماه است که از برادرم خبر ندارم.	I haven't heard from my brother for a month.
+talk-0131	hospitality	بفرمایید، چای تازه‌دم است.	Please have some, the tea is freshly brewed.
+talk-0132	hospitality	شام را پیش ما بمان.	Stay with us for dinner.
+talk-0133	hospitality	تعارف نکن، خانهٔ خودت است.	Don't be shy, it's your own home.
+talk-0134	hospitality	یک خرما بردار، تازه چیده‌ایم.	Take a date, we've just picked them.
+talk-0135	hospitality	ببخشید که چیزی آماده نداشتیم.	Sorry that we had nothing ready.
+talk-0136	hospitality	دست شما درد نکند، خیلی خوشمزه بود.	Thank you, it was very delicious.
+talk-0137	hospitality	امشب همین‌جا بخواب، راه دور است.	Sleep here tonight, the road is long.
+talk-0138	hospitality	برای مهمان‌ها رختخواب پهن کن.	Spread out bedding for the guests.
+talk-0139	hospitality	مهمان‌ها از بندر آمده‌اند.	The guests have come from the port.
+talk-0140	hospitality	یک لیوان شربت خنک برایشان بیاور.	Bring them a glass of cool sherbet.
+talk-0141	hospitality	بیشتر بخور، هنوز چیزی نخورده‌ای.	Eat more, you haven't eaten anything yet.
+talk-0142	hospitality	قلیان را برای پدربزرگ چاق کن.	Prepare the water pipe for grandfather.
+talk-0143	hospitality	زود بیا، همه منتظر تو هستند.	Come soon, everyone is waiting for you.
+talk-0144	hospitality	فردا ناهار مهمان ما باشید.	Be our guests for lunch tomorrow.
+talk-0145	hospitality	چرا این‌قدر کم ماندی؟	Why did you stay so briefly?
+talk-0146	hospitality	دفعهٔ بعد بچه‌ها را هم بیاور.	Next time bring the children too.
+talk-0147	hospitality	جای شما خیلی خالی بود.	We really missed you.
+talk-0148	hospitality	بیا تو، بیرون خیلی گرم است.	Come in, it's very hot outside.
+talk-0149	hospitality	مادرم برایتان حلوا فرستاده است.	My mother has sent you halva.
+talk-0150	hospitality	سفره را جمع کنیم؟	Shall we clear the eating cloth?
+talk-0151	phone	الو، صدایم را می‌شنوی؟	Hello, can you hear me?
+talk-0152	phone	صدا قطع و وصل می‌شود.	The sound keeps cutting out.
+talk-0153	phone	بعداً دوباره زنگ می‌زنم.	I'll call again later.
+talk-0154	phone	گوشی را به پدرت بده.	Give the phone to your father.
+talk-0155	phone	شارژ گوشی‌ام تمام شده است.	My phone battery has run out.
+talk-0156	phone	برایم یک پیام بفرست.	Send me a message.
+talk-0157	phone	عکس بچه را برایم بفرست.	Send me the baby's photo.
+talk-0158	phone	دیروز چند بار به تو زنگ زدم.	I called you several times yesterday.
+talk-0159	phone	اینجا آنتن نمی‌دهد.	There is no signal here.
+talk-0160	phone	وقتی رسیدی خبرم کن.	Let me know when you arrive.
+talk-0161	phone	شمارهٔ تلفنت را برایم بنویس.	Write down your phone number for me.
+talk-0162	phone	برادرم از دبی زنگ زد.	My brother called from Dubai.
+talk-0163	phone	بلندتر حرف بزن، نمی‌شنوم.	Speak louder, I can't hear.
+talk-0164	phone	الان نمی‌توانم حرف بزنم، سر کارم.	I can't talk now, I'm at work.
+talk-0165	phone	صدایت را ضبط کن و بفرست.	Record your voice and send it.
+talk-0166	directions	خانهٔ کدخدا کجاست؟	Where is the village head's house?
+talk-0167	directions	مستقیم برو، بعد دست راست بپیچ.	Go straight, then turn right.
+talk-0168	directions	مسجد پشت همین کوچه است.	The mosque is behind this very alley.
+talk-0169	directions	نانوایی کنار مدرسه است.	The bakery is next to the school.
+talk-0170	directions	این جاده به کجا می‌رود؟	Where does this road go?
+talk-0171	directions	تا آب‌انبار پیاده می‌رویم.	We'll walk to the cistern.
+talk-0172	directions	از کنار نخلستان رد شو.	Pass by the palm grove.
+talk-0173	directions	چاه آب نزدیک خانهٔ ماست.	The water well is near our house.
+talk-0174	directions	ماشین را زیر سایهٔ درخت بگذار.	Park the car in the shade of the tree.
+talk-0175	directions	راه را گم کردم، کمکم کنید.	I lost my way, help me.
+talk-0176	directions	خانهٔ ما دو کوچه پایین‌تر است.	Our house is two alleys further down.
+talk-0177	directions	از این راه کوتاه‌تر است.	This way is shorter.
+talk-0178	directions	بالای کوه یک چشمه هست.	There is a spring on top of the mountain.
+talk-0179	directions	ایستگاه اتوبوس سر جاده است.	The bus stop is at the head of the road.
+talk-0180	directions	پشت سر من بیا، راه را بلدم.	Follow me, I know the way.
+talk-0181	directions	درمانگاه آن طرف میدان است.	The clinic is on the other side of the square.
+talk-0182	directions	از اینجا دریا پیداست.	The sea can be seen from here.
+talk-0183	directions	دور است، با ماشین برویم.	It's far, let's go by car.
+talk-0184	directions	سر دوراهی منتظرت می‌مانم.	I'll wait for you at the fork in the road.
+talk-0185	directions	این کوچه بن‌بست است.	This alley is a dead end.
+talk-0186	shopping	این پارچه متری چند است؟	How much is this cloth per metre?
+talk-0187	shopping	آخرین قیمتش چند است؟	What is its final price?
+talk-0188	shopping	دو کیلو برنج و یک کیلو شکر بده.	Give me two kilos of rice and a kilo of sugar.
+talk-0189	shopping	پول خرد ندارم.	I don't have change.
+talk-0190	shopping	ماهی تازه دارید؟	Do you have fresh fish?
+talk-0191	shopping	این گوجه‌ها خوب نیستند.	These tomatoes are not good.
+talk-0192	shopping	بقیهٔ پولش را فردا می‌دهم.	I'll pay the rest tomorrow.
+talk-0193	shopping	مغازه کی باز می‌شود؟	When does the shop open?
+talk-0194	shopping	برای عید لباس نو خریدیم.	We bought new clothes for Eid.
+talk-0195	shopping	نان تمام شده، فردا بیا.	The bread is finished, come tomorrow.
+talk-0196	shopping	یک کیسه هم به من بده.	Give me a bag too.
+talk-0197	shopping	این را از بندرعباس آورده‌اند.	They brought this from Bandar Abbas.
+talk-0198	shopping	بازار روز پنجشنبه شلوغ است.	The market is crowded on Thursday.
+talk-0199	shopping	کفش بچه‌ام کوچک شده است.	My child's shoes have become too small.
+talk-0200	shopping	این را برای مادرم می‌خواهم.	I want this for my mother.
+talk-0201	shopping	پارسال همین را ارزان‌تر خریدم.	Last year I bought the same thing cheaper.
+talk-0202	shopping	یک جعبه خرما برای سوغات خریدم.	I bought a box of dates as a souvenir.
+talk-0203	shopping	با کارت حساب می‌کنم.	I'll pay by card.
+talk-0204	shopping	فروشنده خیلی خوش‌اخلاق بود.	The seller was very friendly.
+talk-0205	shopping	این را عوض می‌کنید؟	Will you exchange this?
+talk-0206	health	از دیشب تب دارم.	I've had a fever since last night.
+talk-0207	health	پایم پیچ خورده و درد می‌کند.	I twisted my foot and it hurts.
+talk-0208	health	دکتر گفت باید استراحت کنی.	The doctor said you must rest.
+talk-0209	health	این دارو را بعد از غذا بخور.	Take this medicine after food.
+talk-0210	health	بچه سرما خورده و سرفه می‌کند.	The child has a cold and is coughing.
+talk-0211	health	دندانم خیلی درد می‌کند.	My tooth hurts a lot.
+talk-0212	health	چند روز است که اشتها ندارم.	I've had no appetite for a few days.
+talk-0213	health	مادربزرگ را به درمانگاه بردیم.	We took grandmother to the clinic.
+talk-0214	health	آفتاب خیلی تند است، کلاه بگذار.	The sun is very strong, wear a hat.
+talk-0215	health	زیاد آب بخور تا گرمازده نشوی.	Drink a lot of water so you don't get heatstroke.
+talk-0216	health	دستم را با چاقو بریدم.	I cut my hand with a knife.
+talk-0217	health	زخمش را با آب تمیز بشور.	Wash his wound with clean water.
+talk-0218	health	ان‌شاءالله زود خوب می‌شوی.	God willing, you will get better soon.
+talk-0219	health	پدرم هر روز صبح پیاده‌روی می‌کند.	My father goes walking every morning.
+talk-0220	health	چشم‌هایم خوب نمی‌بیند، عینک لازم دارم.	My eyes don't see well, I need glasses.
+talk-0221	health	بچه را واکسن زدند.	The child was vaccinated.
+talk-0222	health	دیشب از درد خوابم نبرد.	Last night I couldn't sleep from the pain.
+talk-0223	health	مادرم برایم دمنوش درست کرد.	My mother made me a herbal tea.
+talk-0224	health	کمرم از کار زیاد درد گرفته است.	My back hurts from too much work.
+talk-0225	health	نوبت دکتر برای فردا گرفتم.	I made a doctor's appointment for tomorrow.
+talk-0226	children	بچه‌ها، توپ را به حیاط همسایه نیندازید.	Children, don't throw the ball into the neighbour's yard.
+talk-0227	children	پسرم امسال کلاس اول است.	My son is in first grade this year.
+talk-0228	children	اول درست را بخوان، بعد بازی کن.	First do your lessons, then play.
+talk-0229	children	بچه از درخت بالا رفت.	The child climbed up the tree.
+talk-0230	children	برادر کوچکم تازه راه افتاده است.	My little brother has just started walking.
+talk-0231	children	بچه‌ها را زود بخوابان.	Put the children to bed early.
+talk-0232	children	مادربزرگ برایمان قصه گفت.	Grandmother told us a story.
+talk-0233	children	این بچه خیلی شیطان است.	This child is very naughty.
+talk-0234	children	با هم دعوا نکنید، آشتی کنید.	Don't fight with each other, make up.
+talk-0235	children	پسرم در امتحان نمرهٔ خوب گرفت.	My son got a good mark in the exam.
+talk-0236	children	بچه گرسنه است، شیرش بده.	The baby is hungry, feed him milk.
+talk-0237	children	بچه‌ها کنار دریا قلعهٔ شنی ساختند.	The children built a sand castle by the sea.
+talk-0238	children	دست به آتش نزن، می‌سوزی.	Don't touch the fire, you'll get burned.
+talk-0239	children	عروسکت را کجا گذاشتی؟	Where did you put your doll?
+talk-0240	children	بچه‌ها با بزغاله بازی می‌کنند.	The children are playing with the kid goat.
+talk-0241	children	معلم از پسرت تعریف کرد.	The teacher praised your son.
+talk-0242	children	بچه زمین خورد و زانویش زخم شد.	The child fell and scraped his knee.
+talk-0243	children	وقتی بزرگ شدی چه کاره می‌شوی؟	What will you be when you grow up?
+talk-0244	children	بچه‌ها، بیایید شام بخورید.	Children, come and eat dinner.
+talk-0245	children	آرام بازی کنید که چیزی نشکند.	Play gently so nothing breaks.
+talk-0246	sea_fishing	ماهیگیرها هنوز از دریا برنگشته‌اند.	The fishermen haven't come back from the sea yet.
+talk-0247	sea_fishing	امروز دریا آرام است.	The sea is calm today.
+talk-0248	sea_fishing	موج‌ها خیلی بلند شده‌اند.	The waves have become very high.
+talk-0249	sea_fishing	لنج دیروز از بندر برگشت.	The dhow came back from the port yesterday.
+talk-0250	sea_fishing	تور ماهیگیری پاره شده است.	The fishing net is torn.
+talk-0251	sea_fishing	امروز ماهی زیادی گرفتیم.	We caught a lot of fish today.
+talk-0252	sea_fishing	قایق را به ساحل بکشید.	Pull the boat onto the shore.
+talk-0253	sea_fishing	آب دریا پایین رفته است.	The sea water has gone down.
+talk-0254	sea_fishing	ماهی را نمک بزن و خشک کن.	Salt the fish and dry it.
+talk-0255	sea_fishing	بوی دریا را دوست دارم.	I love the smell of the sea.
+talk-0256	sea_fishing	ملوان‌ها شب روی عرشه خوابیدند.	The sailors slept on the deck at night.
+talk-0257	sea_fishing	طوفان شد و برگشتیم.	A storm came and we turned back.
+talk-0258	sea_fishing	میگو امسال کم است.	There are few shrimps this year.
+talk-0259	sea_fishing	موتور قایق خاموش شد.	The boat's engine died.
+talk-0260	sea_fishing	ناخدا راه دریا را خوب بلد است.	The captain knows the sea routes well.
+talk-0261	sea_fishing	روی ساحل صدف جمع کردیم.	We collected shells on the beach.
+talk-0262	sea_fishing	با لنج به آن طرف آب رفتند.	They went across the water by dhow.
+talk-0263	sea_fishing	ماهی را کباب کنیم یا سرخ کنیم؟	Shall we grill the fish or fry it?
+talk-0264	sea_fishing	غروب کنار دریا قدم زدیم.	We walked by the sea at sunset.
+talk-0265	sea_fishing	پدرم سی سال ماهیگیر بود.	My father was a fisherman for thirty years.
+talk-0266	weather_talk	امروز هوا خیلی شرجی است.	The air is very humid today.
+talk-0267	weather_talk	فکر کنم امشب باران بیاید.	I think it will rain tonight.
+talk-0268	weather_talk	باد خاک آورده، پنجره‌ها را ببند.	The wind has brought dust, close the windows.
+talk-0269	weather_talk	چه هوای خوبی است، برویم بیرون.	What nice weather, let's go out.
+talk-0270	weather_talk	امسال تابستان خیلی گرم بود.	This summer was very hot.
+talk-0271	weather_talk	آسمان ابری است ولی باران نمی‌آید.	The sky is cloudy but it isn't raining.
+talk-0272	weather_talk	شب‌ها روی پشت‌بام می‌خوابیم.	At night we sleep on the roof.
+talk-0273	weather_talk	سیل آمد و جاده را بست.	A flood came and closed the road.
+talk-0274	weather_talk	هوا که خنک شد، کار می‌کنیم.	When it gets cool, we'll work.
+talk-0275	weather_talk	برق رفته و کولر کار نمی‌کند.	The power is out and the cooler isn't working.
+talk-0276	weather_talk	امروز آفتاب سوزان است.	The sun is scorching today.
+talk-0277	weather_talk	باران که بیاید، زمین سبز می‌شود.	When it rains, the land turns green.
+talk-0278	weather_talk	صبح مه بود و جاده پیدا نبود.	It was foggy in the morning and the road couldn't be seen.
+talk-0279	weather_talk	زمستان اینجا سرد نیست.	Winter is not cold here.
+talk-0280	weather_talk	رعد و برق بچه‌ها را ترساند.	The thunder and lightning frightened the children.
+talk-0281	work_school	فردا صبح باید سر کار بروم.	Tomorrow morning I have to go to work.
+talk-0282	work_school	امروز کار زیادی داشتم.	I had a lot of work today.
+talk-0283	work_school	برادرم در شهر کار پیدا کرد.	My brother found work in the city.
+talk-0284	work_school	حقوق این ماه هنوز نیامده است.	This month's salary hasn't come yet.
+talk-0285	work_school	با هم کار کنیم زودتر تمام می‌شود.	If we work together it will finish sooner.
+talk-0286	work_school	معلم امروز به مدرسه نیامد.	The teacher didn't come to school today.
+talk-0287	work_school	کتابم را در کلاس جا گذاشتم.	I left my book in the classroom.
+talk-0288	work_school	امتحان ریاضی سخت بود.	The maths exam was hard.
+talk-0289	work_school	خواهرم در دانشگاه پرستاری می‌خواند.	My sister studies nursing at university.
+talk-0290	work_school	بنا فردا دیوار را تمام می‌کند.	The builder will finish the wall tomorrow.
+talk-0291	work_school	این کار از دست من برنمی‌آید.	I can't manage this job.
+talk-0292	work_school	مرخصی گرفتم که به عروسی بیایم.	I took leave to come to the wedding.
+talk-0293	work_school	عمویم در بندر باربری می‌کند.	My uncle works as a porter at the port.
+talk-0294	work_school	کارگرها ظهر استراحت می‌کنند.	The workers rest at noon.
+talk-0295	work_school	درس‌هایم را با دوستم می‌خوانم.	I study my lessons with my friend.
+talk-0296	work_school	مدرسه کی تعطیل می‌شود؟	When does school finish?
+talk-0297	work_school	امروز کلاس تعطیل است.	There is no class today.
+talk-0298	work_school	ابزارها را در انبار بگذار.	Put the tools in the storeroom.
+talk-0299	work_school	کار امروز را به فردا نینداز.	Don't put off today's work until tomorrow.
+talk-0300	work_school	خسته نباشی، کار خوبی کردی.	Well done, you did a good job.

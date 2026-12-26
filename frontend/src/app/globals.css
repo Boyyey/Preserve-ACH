@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --achomi-bg: #f5efe3;
+  --achomi-ink: #1f2933;
+}
+
+body {
+  background-color: var(--achomi-bg);
+  color: var(--achomi-ink);
+}

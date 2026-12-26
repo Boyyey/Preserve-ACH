@@ -1,0 +1,16 @@
+node_modules/
+.next/
+dist/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+*.local
+.pytest_cache/
+.mypy_cache/
+.DS_Store
+data/exports/*
+!data/exports/.gitkeep
+backend/media/
+frontend/tsconfig.tsbuildinfo

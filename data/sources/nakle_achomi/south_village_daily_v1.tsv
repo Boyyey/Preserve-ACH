@@ -1,0 +1,201 @@
+external_id	category	persian_text	english_text
+vil-0001	morning	صبح زود از خواب بیدار شدم.	I woke up early in the morning.
+vil-0002	morning	مادرم نان تازه پخت.	My mother baked fresh bread.
+vil-0003	morning	پدرم بعد از نماز صبح به نخلستان رفت.	My father went to the palm grove after the morning prayer.
+vil-0004	morning	هوا هنوز خنک است.	The air is still cool.
+vil-0005	morning	بیا با هم صبحانه بخوریم.	Come, let's have breakfast together.
+vil-0006	morning	چای را دم کردی؟	Did you brew the tea?
+vil-0007	morning	صبحانه نان و پنیر و خرما داریم.	For breakfast we have bread, cheese and dates.
+vil-0008	morning	خروس‌ها صبح زود می‌خوانند.	The roosters crow early in the morning.
+vil-0009	morning	بچه‌ها هنوز خواب هستند.	The children are still asleep.
+vil-0010	morning	دست و صورتت را بشوی.	Wash your hands and face.
+vil-0011	morning	آفتاب تازه درآمده است.	The sun has just come up.
+vil-0012	morning	کفش‌هایت را بپوش، دیر شد.	Put on your shoes, it's getting late.
+vil-0013	family	برادرم در دبی کار می‌کند.	My brother works in Dubai.
+vil-0014	family	خواهرم دو بچه دارد.	My sister has two children.
+vil-0015	family	مادربزرگم قصه‌های قدیمی تعریف می‌کند.	My grandmother tells old stories.
+vil-0016	family	پدربزرگم هر روز به مسجد می‌رود.	My grandfather goes to the mosque every day.
+vil-0017	family	امشب عمویم به خانهٔ ما می‌آید.	Tonight my uncle is coming to our house.
+vil-0018	family	دخترم امسال به مدرسه می‌رود.	My daughter starts school this year.
+vil-0019	family	پسرم به پدرش کمک می‌کند.	My son helps his father.
+vil-0020	family	خانوادهٔ ما بزرگ است.	Our family is big.
+vil-0021	family	همهٔ فامیل برای عید نوروز جمع شدند.	The whole family gathered for Nowruz.
+vil-0022	family	دلم برای مادرم تنگ شده است.	I miss my mother.
+vil-0023	family	زن‌عمویم آش خوشمزه‌ای پخت.	My aunt cooked a delicious soup.
+vil-0024	family	برادر کوچکم گریه می‌کند.	My little brother is crying.
+vil-0025	family	به پدرت سلام برسان.	Give my regards to your father.
+vil-0026	family	خاله‌ام در شهر زندگی می‌کند.	My aunt lives in the city.
+vil-0027	palms_farming	خرماها رسیده‌اند.	The dates have ripened.
+vil-0028	palms_farming	امروز باید نخل‌ها را آب بدهیم.	Today we must water the palm trees.
+vil-0029	palms_farming	پدرم از نخل بالا رفت.	My father climbed the palm tree.
+vil-0030	palms_farming	خرما را در زنبیل بریز.	Put the dates in the basket.
+vil-0031	palms_farming	امسال محصول خوبی داشتیم.	We had a good harvest this year.
+vil-0032	palms_farming	گندم‌ها زرد شده‌اند.	The wheat has turned yellow.
+vil-0033	palms_farming	باران نبارید و زمین خشک شد.	It didn't rain and the land dried up.
+vil-0034	palms_farming	فردا گندم درو می‌کنیم.	Tomorrow we will harvest the wheat.
+vil-0035	palms_farming	این زمین مال پدربزرگم بود.	This land belonged to my grandfather.
+vil-0036	palms_farming	بیل را از انبار بیاور.	Bring the shovel from the storeroom.
+vil-0037	palms_farming	گوجه‌ها را از گلخانه چیدیم.	We picked the tomatoes from the greenhouse.
+vil-0038	palms_farming	درخت لیمو میوه داده است.	The lemon tree has borne fruit.
+vil-0039	palms_farming	کارگرها زیر سایهٔ نخل استراحت می‌کنند.	The workers are resting in the shade of the palm tree.
+vil-0040	palms_farming	برگ‌های خشک نخل را جمع کن.	Gather the dry palm leaves.
+vil-0041	palms_farming	این خرما خیلی شیرین است.	These dates are very sweet.
+vil-0042	palms_farming	تراکتور خراب شده است.	The tractor has broken down.
+vil-0043	animals	بزها را به صحرا بردم.	I took the goats out to graze.
+vil-0044	animals	گوسفندها تشنه هستند.	The sheep are thirsty.
+vil-0045	animals	مرغ‌ها تخم گذاشته‌اند.	The hens have laid eggs.
+vil-0046	animals	شیر بز را بدوش.	Milk the goat.
+vil-0047	animals	سگ ما شب‌ها نگهبانی می‌دهد.	Our dog keeps watch at night.
+vil-0048	animals	الاغ بار را به ده آورد.	The donkey brought the load to the village.
+vil-0049	animals	گربه زیر ماشین خوابیده است.	The cat is sleeping under the car.
+vil-0050	animals	چوپان گله را برگرداند.	The shepherd brought the flock back.
+vil-0051	animals	یک بزغاله به دنیا آمد.	A baby goat was born.
+vil-0052	animals	به مرغ‌ها دانه بده.	Give the hens some grain.
+vil-0053	animals	شترها از کنار جاده رد شدند.	The camels passed along the road.
+vil-0054	animals	مواظب عقرب باش!	Watch out for scorpions!
+vil-0055	animals	گاو شیر زیادی می‌دهد.	The cow gives a lot of milk.
+vil-0056	water_weather	امروز هوا خیلی گرم است.	It's very hot today.
+vil-0057	water_weather	برکه پر از آب باران شد.	The cistern filled up with rainwater.
+vil-0058	water_weather	آب برکه را برای خوردن نگه می‌داریم.	We keep the cistern water for drinking.
+vil-0059	water_weather	دیشب باد شدیدی آمد.	There was a strong wind last night.
+vil-0060	water_weather	ابرها سیاه شده‌اند، باران می‌آید.	The clouds have turned dark, it's going to rain.
+vil-0061	water_weather	امسال باران کم بارید.	It rained little this year.
+vil-0062	water_weather	کولر را روشن کن.	Turn on the air cooler.
+vil-0063	water_weather	تابستان‌ها شب‌ها روی پشت‌بام می‌خوابیم.	In summer we sleep on the roof at night.
+vil-0064	water_weather	گرد و خاک همه جا را گرفته است.	Dust has covered everything.
+vil-0065	water_weather	آب لوله‌کشی قطع شده است.	The tap water has been cut off.
+vil-0066	water_weather	بعد از باران بوی خاک می‌آید.	After the rain you can smell the earth.
+vil-0067	water_weather	زمستان اینجا هوا خوب است.	In winter the weather here is nice.
+vil-0068	water_weather	کوزه را از آب پر کن.	Fill the jug with water.
+vil-0069	water_weather	سیل جاده را خراب کرد.	The flood damaged the road.
+vil-0070	water_weather	چاه آب خشک شده است.	The water well has dried up.
+vil-0071	food	ناهار ماهی و برنج داریم.	We have fish and rice for lunch.
+vil-0072	food	مادرم مهیاوه درست کرد.	My mother made mahyaveh (fish sauce).
+vil-0073	food	نان محلی را روی ساج می‌پزیم.	We bake the local bread on the griddle.
+vil-0074	food	غذا آماده است، بیایید!	The food is ready, come!
+vil-0075	food	چای شیرین می‌خوری یا تلخ؟	Do you take your tea with sugar or without?
+vil-0076	food	برای مهمان‌ها حلوا پختیم.	We made halva for the guests.
+vil-0077	food	برنج را خیس کن.	Soak the rice.
+vil-0078	food	این غذا خیلی تند است.	This food is very spicy.
+vil-0079	food	سفره را پهن کن.	Spread the tablecloth.
+vil-0080	food	من سیر شدم، دستت درد نکند.	I'm full, thank you.
+vil-0081	food	کمی نمک به من بده.	Give me a little salt.
+vil-0082	food	پیاز و گوجه را خرد کن.	Chop the onion and the tomato.
+vil-0083	food	بچه‌ها دوغ دوست دارند.	The children like doogh (yogurt drink).
+vil-0084	food	شام را زود بخوریم.	Let's eat dinner early.
+vil-0085	food	دیگ را روی آتش بگذار.	Put the pot on the fire.
+vil-0086	food	خرما و قهوه برای مهمان آوردند.	They brought dates and coffee for the guest.
+vil-0087	food	نان خشک شده است.	The bread has gone dry.
+vil-0088	food	ماهی را از بندر خریدیم.	We bought the fish at the port.
+vil-0089	food	هیزم برای تنور جمع کن.	Gather firewood for the clay oven.
+vil-0090	food	تنور را روشن کردیم.	We lit the clay oven.
+vil-0091	market	فردا به بازار شهر می‌روم.	Tomorrow I'm going to the city market.
+vil-0092	market	این پارچه چند است؟	How much is this fabric?
+vil-0093	market	خیلی گران است، تخفیف بده.	It's too expensive, give me a discount.
+vil-0094	market	از مغازه شیر و نان بخر.	Buy milk and bread from the shop.
+vil-0095	market	مغازه بسته بود.	The shop was closed.
+vil-0096	market	پول خرد نداری؟	Don't you have any small change?
+vil-0097	market	یک کیلو گوجه بده.	Give me a kilo of tomatoes.
+vil-0098	market	بقال ده آدم مهربانی است.	The village grocer is a kind man.
+vil-0099	market	خرماها را به بازار بردیم و فروختیم.	We took the dates to the market and sold them.
+vil-0100	market	برای عید لباس نو خریدم.	I bought new clothes for the New Year.
+vil-0101	market	قیمت‌ها خیلی بالا رفته است.	Prices have gone up a lot.
+vil-0102	market	کیسه‌ها سنگین است، کمکم کن.	The bags are heavy, help me.
+vil-0103	school_children	بچه‌ها به مدرسه رفتند.	The children went to school.
+vil-0104	school_children	مشق‌هایت را نوشتی؟	Did you do your homework?
+vil-0105	school_children	معلم امروز نیامد.	The teacher didn't come today.
+vil-0106	school_children	بچه‌ها در کوچه فوتبال بازی می‌کنند.	The children are playing football in the alley.
+vil-0107	school_children	کیفت را فراموش نکن.	Don't forget your bag.
+vil-0108	school_children	پسرم در امتحان نمرهٔ خوبی گرفت.	My son got a good mark in the exam.
+vil-0109	school_children	مدرسهٔ ده فقط سه کلاس دارد.	The village school has only three classrooms.
+vil-0110	school_children	بچه‌ها، سروصدا نکنید!	Children, don't make noise!
+vil-0111	school_children	دخترم می‌خواهد دکتر شود.	My daughter wants to become a doctor.
+vil-0112	school_children	کتابت را باز کن و بخوان.	Open your book and read.
+vil-0113	school_children	زنگ مدرسه خورد.	The school bell rang.
+vil-0114	home	حیاط را جارو کن.	Sweep the courtyard.
+vil-0115	home	لباس‌ها را روی بند پهن کردم.	I hung the clothes on the line.
+vil-0116	home	در را ببند، گرد و خاک می‌آید.	Close the door, the dust is coming in.
+vil-0117	home	فرش‌ها را تکاندیم.	We shook out the carpets.
+vil-0118	home	چراغ را خاموش کن.	Turn off the light.
+vil-0119	home	ظرف‌ها را شستی؟	Did you wash the dishes?
+vil-0120	home	سقف خانه چکه می‌کند.	The roof of the house is leaking.
+vil-0121	home	برق رفت.	The electricity went out.
+vil-0122	home	مهمان داریم، خانه را مرتب کن.	We have guests, tidy up the house.
+vil-0123	home	کلید را زیر فرش گذاشتم.	I put the key under the carpet.
+vil-0124	home	دیوار حیاط را گچ کردیم.	We plastered the courtyard wall.
+vil-0125	home	پنکه را روشن کن.	Turn on the fan.
+vil-0126	home	رختخواب‌ها را جمع کن.	Fold up the bedding.
+vil-0127	health	سرم درد می‌کند.	I have a headache.
+vil-0128	health	بچه تب دارد.	The child has a fever.
+vil-0129	health	باید او را به درمانگاه ببریم.	We must take them to the clinic.
+vil-0130	health	دکتر هفته‌ای یک بار به ده می‌آید.	The doctor comes to the village once a week.
+vil-0131	health	قرص‌هایت را خوردی؟	Did you take your pills?
+vil-0132	health	پایم پیچ خورد.	I twisted my ankle.
+vil-0133	health	زیاد آب بخور، هوا گرم است.	Drink plenty of water, it's hot.
+vil-0134	health	حالت بهتر شد؟	Are you feeling better?
+vil-0135	health	چشم‌های مادربزرگ خوب نمی‌بیند.	Grandmother's eyesight is poor.
+vil-0136	health	خدا شفایش بدهد.	May God heal them.
+vil-0137	community	امشب عروسی پسر همسایه است.	Tonight is the wedding of the neighbour's son.
+vil-0138	community	زن‌ها در عروسی دست می‌زنند و می‌خوانند.	The women clap and sing at the wedding.
+vil-0139	community	مردم ده برای نماز جمعه می‌روند.	The villagers go to Friday prayer.
+vil-0140	community	ماه رمضان روزه می‌گیریم.	We fast during the month of Ramadan.
+vil-0141	community	همسایه‌ها به دیدن ما آمدند.	The neighbours came to visit us.
+vil-0142	community	برای عزاداری به مسجد رفتیم.	We went to the mosque for the mourning ceremony.
+vil-0143	community	عیدتان مبارک!	Happy holiday to you!
+vil-0144	community	بزرگ‌ترهای ده جلسه گذاشتند.	The village elders held a meeting.
+vil-0145	community	همه برای ساختن مسجد کمک کردند.	Everyone helped build the mosque.
+vil-0146	community	شب‌ها مردها در قهوه‌خانه جمع می‌شوند.	In the evenings the men gather at the teahouse.
+vil-0147	community	همسایه‌مان یک ظرف غذای نذری آورد.	Our neighbour brought a dish of votive food.
+vil-0148	community	کی عروسی می‌کنی؟	When are you getting married?
+vil-0149	community	داماد سوار ماشین گل‌زده شد.	The groom got into the flower-decorated car.
+vil-0150	travel_work	برادرم برای کار به امارات رفت.	My brother went to the Emirates for work.
+vil-0151	travel_work	اتوبوس شهر ساعت هفت حرکت می‌کند.	The bus to the city leaves at seven.
+vil-0152	travel_work	با موتور به ده بالا رفتم.	I rode my motorbike to the upper village.
+vil-0153	travel_work	جاده خاکی است و ماشین تکان می‌خورد.	The road is unpaved and the car shakes.
+vil-0154	travel_work	فردا به لار می‌روم.	Tomorrow I'm going to Lar.
+vil-0155	travel_work	بنزین ماشین تمام شده است.	The car has run out of petrol.
+vil-0156	travel_work	پدرم راننده کامیون است.	My father is a truck driver.
+vil-0157	travel_work	تابستان به بندرعباس رفتیم.	In summer we went to Bandar Abbas.
+vil-0158	travel_work	کی برمی‌گردی؟	When are you coming back?
+vil-0159	travel_work	سفر به خیر!	Have a good trip!
+vil-0160	travel_work	برادرم هر ماه پول می‌فرستد.	My brother sends money every month.
+vil-0161	travel_work	از دبی برایم ساعت آورد.	He brought me a watch from Dubai.
+vil-0162	travel_work	نجار در را تعمیر کرد.	The carpenter repaired the door.
+vil-0163	travel_work	زن‌ها از برگ نخل حصیر می‌بافند.	The women weave mats from palm leaves.
+vil-0164	travel_work	از برگ نخل سبد می‌بافند.	They weave baskets from palm leaves.
+vil-0165	travel_work	بنا دیوار تازه‌ای ساخت.	The builder built a new wall.
+vil-0166	travel_work	امروز کار زیادی دارم.	I have a lot of work today.
+vil-0167	travel_work	ماهیگیرها صبح زود به دریا رفتند.	The fishermen went to sea early in the morning.
+vil-0168	travel_work	تور ماهیگیری پاره شد.	The fishing net tore.
+vil-0169	travel_work	مزد کارگرها را دادیم.	We paid the workers' wages.
+vil-0170	evening	عصر زیر سایهٔ دیوار نشستیم.	In the afternoon we sat in the shade of the wall.
+vil-0171	evening	خورشید غروب کرد.	The sun set.
+vil-0172	evening	شب‌ها آسمان پر از ستاره است.	At night the sky is full of stars.
+vil-0173	evening	تلویزیون را خاموش کن و بخواب.	Turn off the television and go to sleep.
+vil-0174	evening	شام چه داریم؟	What do we have for dinner?
+vil-0175	evening	بعد از شام چای می‌خوریم.	After dinner we drink tea.
+vil-0176	evening	مادربزرگ برای بچه‌ها قصه گفت.	Grandmother told the children a story.
+vil-0177	evening	شب به خیر.	Good night.
+vil-0178	evening	فردا صبح زود بیدارم کن.	Wake me up early tomorrow morning.
+vil-0179	evening	در حیاط را قفل کردی؟	Did you lock the courtyard door?
+vil-0180	conversation	سلام، حالت چطور است؟	Hello, how are you?
+vil-0181	conversation	خوبم، خدا را شکر.	I'm fine, thank God.
+vil-0182	conversation	کجا می‌روی؟	Where are you going?
+vil-0183	conversation	بیا داخل، خوش آمدی.	Come in, welcome.
+vil-0184	conversation	چند سال داری؟	How old are you?
+vil-0185	conversation	اسمت چیست؟	What is your name?
+vil-0186	conversation	بنشین تا چای بیاورم.	Sit down while I bring some tea.
+vil-0187	conversation	ببخشید، دیر کردم.	Sorry, I'm late.
+vil-0188	conversation	فردا می‌بینمت.	See you tomorrow.
+vil-0189	conversation	خسته نباشی.	Well done, you must be tired (greeting to someone working).
+vil-0190	conversation	دستت درد نکند.	Thank you (lit. may your hand not hurt).
+vil-0191	conversation	نمی‌دانم، از پدرم بپرس.	I don't know, ask my father.
+vil-0192	conversation	صبر کن، الان می‌آیم.	Wait, I'm coming now.
+vil-0193	conversation	چه خبر؟	What's new?
+vil-0194	conversation	کار داری؟	Are you busy?
+vil-0195	conversation	به خانهٔ ما بیا.	Come to our house.
+vil-0196	conversation	خداحافظ.	Goodbye.
+vil-0197	conversation	تلفنت را جواب نمی‌دهی.	You don't answer your phone.
+vil-0198	conversation	مواظب خودت باش.	Take care of yourself.
+vil-0199	conversation	همه چیز خوب است.	Everything is fine.
+vil-0200	conversation	حرفت را باور نمی‌کنم.	I don't believe what you're saying.
